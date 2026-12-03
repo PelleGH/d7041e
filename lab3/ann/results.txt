@@ -1,0 +1,334 @@
+Running - lr=0.5 - activation = sigmoid
+Creating data...
+Batch size 100, the number of examples 60000.
+Batch size 100, the number of examples 10000.
+Done!
+Initializing input layer with size 784.
+Initializing hidden layer with size 100.
+Initializing hidden layer with size 100.
+Initializing output layer with size 10.
+Done!
+Training for 70 epochs...
+[   0]  Training error: 0.90137 Test error: 0.90420	 Test acc: 9.58%%
+[   1]  Training error: 0.90263 Test error: 0.90180	 Test acc: 9.82%%
+[   2]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[   3]  Training error: 0.90085 Test error: 0.89910	 Test acc: 10.09%%
+[   4]  Training error: 0.90137 Test error: 0.90420	 Test acc: 9.58%%
+[   5]  Training error: 0.90965 Test error: 0.91080	 Test acc: 8.92%%
+[   6]  Training error: 0.89558 Test error: 0.89720	 Test acc: 10.28%%
+[   7]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[   8]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[   9]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  10]  Training error: 0.90137 Test error: 0.90420	 Test acc: 9.58%%
+[  11]  Training error: 0.90085 Test error: 0.89910	 Test acc: 10.09%%
+[  12]  Training error: 0.88763 Test error: 0.88650	 Test acc: 11.35%%
+[  13]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  14]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  15]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  16]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  17]  Training error: 0.90085 Test error: 0.89910	 Test acc: 10.09%%
+[  18]  Training error: 0.88763 Test error: 0.88650	 Test acc: 11.35%%
+[  19]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  20]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  21]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  22]  Training error: 0.90965 Test error: 0.91080	 Test acc: 8.92%%
+[  23]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  24]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  25]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  26]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  27]  Training error: 0.90137 Test error: 0.90420	 Test acc: 9.58%%
+[  28]  Training error: 0.88763 Test error: 0.88650	 Test acc: 11.35%%
+[  29]  Training error: 0.90965 Test error: 0.91080	 Test acc: 8.92%%
+[  30]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  31]  Training error: 0.90085 Test error: 0.89910	 Test acc: 10.09%%
+[  32]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  33]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  34]  Training error: 0.89558 Test error: 0.89720	 Test acc: 10.28%%
+[  35]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  36]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  37]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  38]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  39]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  40]  Training error: 0.90085 Test error: 0.89910	 Test acc: 10.09%%
+[  41]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  42]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  43]  Training error: 0.90263 Test error: 0.90180	 Test acc: 9.82%%
+[  44]  Training error: 0.90085 Test error: 0.89910	 Test acc: 10.09%%
+[  45]  Training error: 0.89558 Test error: 0.89720	 Test acc: 10.28%%
+[  46]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  47]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  48]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  49]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  50]  Training error: 0.90070 Test error: 0.89680	 Test acc: 10.32%%
+[  51]  Training error: 0.88763 Test error: 0.88650	 Test acc: 11.35%%
+[  52]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  53]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  54]  Training error: 0.90128 Test error: 0.90200	 Test acc: 9.80%%
+[  55]  Training error: 0.90965 Test error: 0.91080	 Test acc: 8.92%%
+[  56]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  57]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  58]  Training error: 0.90965 Test error: 0.91080	 Test acc: 8.92%%
+[  59]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  60]  Training error: 0.90263 Test error: 0.90180	 Test acc: 9.82%%
+[  61]  Training error: 0.90137 Test error: 0.90420	 Test acc: 9.58%%
+[  62]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  63]  Training error: 0.88763 Test error: 0.88650	 Test acc: 11.35%%
+[  64]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  65]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  66]  Training error: 0.89782 Test error: 0.89900	 Test acc: 10.10%%
+[  67]  Training error: 0.90070 Test error: 0.89680	 Test acc: 10.32%%
+[  68]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+[  69]  Training error: 0.90248 Test error: 0.90260	 Test acc: 9.74%%
+Done:)
+
+
+Running - lr=0.05 - activation = sigmoid
+Creating data...
+Batch size 100, the number of examples 60000.
+Batch size 100, the number of examples 10000.
+Done!
+Initializing input layer with size 784.
+Initializing hidden layer with size 100.
+Initializing hidden layer with size 100.
+Initializing output layer with size 10.
+Done!
+Training for 70 epochs...
+[   0]  Training error: 0.47327 Test error: 0.48010	 Test acc: 51.99%%
+[   1]  Training error: 0.11345 Test error: 0.11290	 Test acc: 88.71%%
+[   2]  Training error: 0.05252 Test error: 0.05710	 Test acc: 94.29%%
+[   3]  Training error: 0.04053 Test error: 0.04600	 Test acc: 95.40%%
+[   4]  Training error: 0.03775 Test error: 0.04580	 Test acc: 95.42%%
+[   5]  Training error: 0.03182 Test error: 0.04310	 Test acc: 95.69%%
+[   6]  Training error: 0.03417 Test error: 0.04800	 Test acc: 95.20%%
+[   7]  Training error: 0.02650 Test error: 0.04110	 Test acc: 95.89%%
+[   8]  Training error: 0.02948 Test error: 0.04260	 Test acc: 95.74%%
+[   9]  Training error: 0.02200 Test error: 0.03750	 Test acc: 96.25%%
+[  10]  Training error: 0.02195 Test error: 0.03820	 Test acc: 96.18%%
+[  11]  Training error: 0.01610 Test error: 0.03560	 Test acc: 96.44%%
+[  12]  Training error: 0.02388 Test error: 0.03950	 Test acc: 96.05%%
+[  13]  Training error: 0.02125 Test error: 0.04030	 Test acc: 95.97%%
+[  14]  Training error: 0.01833 Test error: 0.03730	 Test acc: 96.27%%
+[  15]  Training error: 0.02077 Test error: 0.04210	 Test acc: 95.79%%
+[  16]  Training error: 0.01172 Test error: 0.03370	 Test acc: 96.63%%
+[  17]  Training error: 0.01513 Test error: 0.03400	 Test acc: 96.60%%
+[  18]  Training error: 0.01115 Test error: 0.03450	 Test acc: 96.55%%
+[  19]  Training error: 0.00955 Test error: 0.03200	 Test acc: 96.80%%
+[  20]  Training error: 0.01125 Test error: 0.03360	 Test acc: 96.64%%
+[  21]  Training error: 0.01152 Test error: 0.03420	 Test acc: 96.58%%
+[  22]  Training error: 0.00722 Test error: 0.03300	 Test acc: 96.70%%
+[  23]  Training error: 0.00887 Test error: 0.03240	 Test acc: 96.76%%
+[  24]  Training error: 0.01230 Test error: 0.03580	 Test acc: 96.42%%
+[  25]  Training error: 0.00875 Test error: 0.03270	 Test acc: 96.73%%
+[  26]  Training error: 0.02230 Test error: 0.04520	 Test acc: 95.48%%
+[  27]  Training error: 0.00927 Test error: 0.03390	 Test acc: 96.61%%
+[  28]  Training error: 0.00730 Test error: 0.03150	 Test acc: 96.85%%
+[  29]  Training error: 0.00920 Test error: 0.03640	 Test acc: 96.36%%
+[  30]  Training error: 0.00595 Test error: 0.03050	 Test acc: 96.95%%
+[  31]  Training error: 0.00392 Test error: 0.03080	 Test acc: 96.92%%
+[  32]  Training error: 0.00307 Test error: 0.03000	 Test acc: 97.00%%
+[  33]  Training error: 0.00212 Test error: 0.02960	 Test acc: 97.04%%
+[  34]  Training error: 0.00250 Test error: 0.03000	 Test acc: 97.00%%
+[  35]  Training error: 0.00058 Test error: 0.02800	 Test acc: 97.20%%
+[  36]  Training error: 0.00040 Test error: 0.02800	 Test acc: 97.20%%
+[  37]  Training error: 0.00025 Test error: 0.02780	 Test acc: 97.22%%
+[  38]  Training error: 0.00015 Test error: 0.02790	 Test acc: 97.21%%
+[  39]  Training error: 0.00007 Test error: 0.02790	 Test acc: 97.21%%
+[  40]  Training error: 0.00003 Test error: 0.02780	 Test acc: 97.22%%
+[  41]  Training error: 0.00005 Test error: 0.02820	 Test acc: 97.18%%
+[  42]  Training error: 0.00002 Test error: 0.02830	 Test acc: 97.17%%
+[  43]  Training error: 0.00002 Test error: 0.02820	 Test acc: 97.18%%
+[  44]  Training error: 0.00002 Test error: 0.02820	 Test acc: 97.18%%
+[  45]  Training error: 0.00002 Test error: 0.02850	 Test acc: 97.15%%
+[  46]  Training error: 0.00000 Test error: 0.02850	 Test acc: 97.15%%
+[  47]  Training error: 0.00000 Test error: 0.02830	 Test acc: 97.17%%
+[  48]  Training error: 0.00000 Test error: 0.02840	 Test acc: 97.16%%
+[  49]  Training error: 0.00000 Test error: 0.02850	 Test acc: 97.15%%
+[  50]  Training error: 0.00000 Test error: 0.02880	 Test acc: 97.12%%
+[  51]  Training error: 0.00000 Test error: 0.02860	 Test acc: 97.14%%
+[  52]  Training error: 0.00000 Test error: 0.02870	 Test acc: 97.13%%
+[  53]  Training error: 0.00000 Test error: 0.02870	 Test acc: 97.13%%
+[  54]  Training error: 0.00000 Test error: 0.02870	 Test acc: 97.13%%
+[  55]  Training error: 0.00000 Test error: 0.02880	 Test acc: 97.12%%
+[  56]  Training error: 0.00000 Test error: 0.02880	 Test acc: 97.12%%
+[  57]  Training error: 0.00000 Test error: 0.02890	 Test acc: 97.11%%
+[  58]  Training error: 0.00000 Test error: 0.02890	 Test acc: 97.11%%
+[  59]  Training error: 0.00000 Test error: 0.02900	 Test acc: 97.10%%
+[  60]  Training error: 0.00000 Test error: 0.02900	 Test acc: 97.10%%
+[  61]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  62]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  63]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  64]  Training error: 0.00000 Test error: 0.02900	 Test acc: 97.10%%
+[  65]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  66]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  67]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  68]  Training error: 0.00000 Test error: 0.02910	 Test acc: 97.09%%
+[  69]  Training error: 0.00000 Test error: 0.02900	 Test acc: 97.10%%
+Done:)
+
+
+Running - lr=0.005 - activation = sigmoid
+Creating data...
+Batch size 100, the number of examples 60000.
+Batch size 100, the number of examples 10000.
+Done!
+Initializing input layer with size 784.
+Initializing hidden layer with size 100.
+Initializing hidden layer with size 100.
+Initializing output layer with size 10.
+Done!
+Training for 70 epochs...
+[   0]  Training error: 0.70340 Test error: 0.70080	 Test acc: 29.92%%
+[   1]  Training error: 0.64723 Test error: 0.64330	 Test acc: 35.67%%
+[   2]  Training error: 0.59952 Test error: 0.59870	 Test acc: 40.13%%
+[   3]  Training error: 0.45503 Test error: 0.46600	 Test acc: 53.40%%
+[   4]  Training error: 0.19827 Test error: 0.18730	 Test acc: 81.27%%
+[   5]  Training error: 0.11237 Test error: 0.10840	 Test acc: 89.16%%
+[   6]  Training error: 0.08967 Test error: 0.08880	 Test acc: 91.12%%
+[   7]  Training error: 0.07530 Test error: 0.07410	 Test acc: 92.59%%
+[   8]  Training error: 0.06382 Test error: 0.06530	 Test acc: 93.47%%
+[   9]  Training error: 0.05497 Test error: 0.05580	 Test acc: 94.42%%
+[  10]  Training error: 0.04798 Test error: 0.04970	 Test acc: 95.03%%
+[  11]  Training error: 0.04278 Test error: 0.04550	 Test acc: 95.45%%
+[  12]  Training error: 0.03832 Test error: 0.04120	 Test acc: 95.88%%
+[  13]  Training error: 0.03423 Test error: 0.03840	 Test acc: 96.16%%
+[  14]  Training error: 0.03077 Test error: 0.03670	 Test acc: 96.33%%
+[  15]  Training error: 0.02798 Test error: 0.03520	 Test acc: 96.48%%
+[  16]  Training error: 0.02605 Test error: 0.03440	 Test acc: 96.56%%
+[  17]  Training error: 0.02427 Test error: 0.03310	 Test acc: 96.69%%
+[  18]  Training error: 0.02275 Test error: 0.03140	 Test acc: 96.86%%
+[  19]  Training error: 0.02148 Test error: 0.03050	 Test acc: 96.95%%
+[  20]  Training error: 0.02050 Test error: 0.03040	 Test acc: 96.96%%
+[  21]  Training error: 0.01952 Test error: 0.02980	 Test acc: 97.02%%
+[  22]  Training error: 0.01858 Test error: 0.02960	 Test acc: 97.04%%
+[  23]  Training error: 0.01803 Test error: 0.03030	 Test acc: 96.97%%
+[  24]  Training error: 0.01723 Test error: 0.03030	 Test acc: 96.97%%
+[  25]  Training error: 0.01665 Test error: 0.03060	 Test acc: 96.94%%
+[  26]  Training error: 0.01562 Test error: 0.03040	 Test acc: 96.96%%
+[  27]  Training error: 0.01458 Test error: 0.03080	 Test acc: 96.92%%
+[  28]  Training error: 0.01385 Test error: 0.03060	 Test acc: 96.94%%
+[  29]  Training error: 0.01295 Test error: 0.03050	 Test acc: 96.95%%
+[  30]  Training error: 0.01197 Test error: 0.03020	 Test acc: 96.98%%
+[  31]  Training error: 0.01102 Test error: 0.03000	 Test acc: 97.00%%
+[  32]  Training error: 0.01027 Test error: 0.02920	 Test acc: 97.08%%
+[  33]  Training error: 0.00943 Test error: 0.02890	 Test acc: 97.11%%
+[  34]  Training error: 0.00872 Test error: 0.02870	 Test acc: 97.13%%
+[  35]  Training error: 0.00807 Test error: 0.02830	 Test acc: 97.17%%
+[  36]  Training error: 0.00735 Test error: 0.02760	 Test acc: 97.24%%
+[  37]  Training error: 0.00682 Test error: 0.02720	 Test acc: 97.28%%
+[  38]  Training error: 0.00632 Test error: 0.02700	 Test acc: 97.30%%
+[  39]  Training error: 0.00567 Test error: 0.02730	 Test acc: 97.27%%
+[  40]  Training error: 0.00533 Test error: 0.02710	 Test acc: 97.29%%
+[  41]  Training error: 0.00485 Test error: 0.02720	 Test acc: 97.28%%
+[  42]  Training error: 0.00440 Test error: 0.02720	 Test acc: 97.28%%
+[  43]  Training error: 0.00407 Test error: 0.02710	 Test acc: 97.29%%
+[  44]  Training error: 0.00382 Test error: 0.02710	 Test acc: 97.29%%
+[  45]  Training error: 0.00352 Test error: 0.02680	 Test acc: 97.32%%
+[  46]  Training error: 0.00335 Test error: 0.02660	 Test acc: 97.34%%
+[  47]  Training error: 0.00323 Test error: 0.02630	 Test acc: 97.37%%
+[  48]  Training error: 0.00312 Test error: 0.02670	 Test acc: 97.33%%
+[  49]  Training error: 0.00298 Test error: 0.02620	 Test acc: 97.38%%
+[  50]  Training error: 0.00268 Test error: 0.02610	 Test acc: 97.39%%
+[  51]  Training error: 0.00253 Test error: 0.02640	 Test acc: 97.36%%
+[  52]  Training error: 0.00247 Test error: 0.02700	 Test acc: 97.30%%
+[  53]  Training error: 0.00235 Test error: 0.02710	 Test acc: 97.29%%
+[  54]  Training error: 0.00228 Test error: 0.02710	 Test acc: 97.29%%
+[  55]  Training error: 0.00212 Test error: 0.02700	 Test acc: 97.30%%
+[  56]  Training error: 0.00188 Test error: 0.02660	 Test acc: 97.34%%
+[  57]  Training error: 0.00177 Test error: 0.02660	 Test acc: 97.34%%
+[  58]  Training error: 0.00173 Test error: 0.02650	 Test acc: 97.35%%
+[  59]  Training error: 0.00162 Test error: 0.02640	 Test acc: 97.36%%
+[  60]  Training error: 0.00140 Test error: 0.02640	 Test acc: 97.36%%
+[  61]  Training error: 0.00113 Test error: 0.02620	 Test acc: 97.38%%
+[  62]  Training error: 0.00095 Test error: 0.02620	 Test acc: 97.38%%
+[  63]  Training error: 0.00077 Test error: 0.02620	 Test acc: 97.38%%
+[  64]  Training error: 0.00062 Test error: 0.02620	 Test acc: 97.38%%
+[  65]  Training error: 0.00052 Test error: 0.02590	 Test acc: 97.41%%
+[  66]  Training error: 0.00047 Test error: 0.02580	 Test acc: 97.42%%
+[  67]  Training error: 0.00043 Test error: 0.02580	 Test acc: 97.42%%
+[  68]  Training error: 0.00035 Test error: 0.02570	 Test acc: 97.43%%
+[  69]  Training error: 0.00022 Test error: 0.02570	 Test acc: 97.43%%
+Done:)
+
+
+Running - lr=0.05 - activation = relu
+Creating data...
+Batch size 100, the number of examples 60000.
+Batch size 100, the number of examples 10000.
+Done!
+Initializing input layer with size 784.
+Initializing hidden layer with size 100.
+Initializing hidden layer with size 100.
+Initializing output layer with size 10.
+Done!
+Training for 70 epochs...
+[   0]  Training error: 0.39787 Test error: 0.39910	 Test acc: 60.09%%
+[   1]  Training error: 0.10990 Test error: 0.10970	 Test acc: 89.03%%
+[   2]  Training error: 0.06947 Test error: 0.07220	 Test acc: 92.78%%
+[   3]  Training error: 0.04770 Test error: 0.05380	 Test acc: 94.62%%
+[   4]  Training error: 0.03522 Test error: 0.04290	 Test acc: 95.71%%
+[   5]  Training error: 0.03425 Test error: 0.04510	 Test acc: 95.49%%
+[   6]  Training error: 0.02722 Test error: 0.03890	 Test acc: 96.11%%
+[   7]  Training error: 0.02417 Test error: 0.03680	 Test acc: 96.32%%
+[   8]  Training error: 0.02185 Test error: 0.03660	 Test acc: 96.34%%
+[   9]  Training error: 0.02067 Test error: 0.03400	 Test acc: 96.60%%
+[  10]  Training error: 0.02483 Test error: 0.04080	 Test acc: 95.92%%
+[  11]  Training error: 0.03082 Test error: 0.04280	 Test acc: 95.72%%
+[  12]  Training error: 0.01922 Test error: 0.03460	 Test acc: 96.54%%
+[  13]  Training error: 0.01767 Test error: 0.03440	 Test acc: 96.56%%
+[  14]  Training error: 0.01445 Test error: 0.03280	 Test acc: 96.72%%
+[  15]  Training error: 0.01200 Test error: 0.03250	 Test acc: 96.75%%
+[  16]  Training error: 0.01653 Test error: 0.03590	 Test acc: 96.41%%
+[  17]  Training error: 0.01243 Test error: 0.03110	 Test acc: 96.89%%
+[  18]  Training error: 0.01297 Test error: 0.03460	 Test acc: 96.54%%
+[  19]  Training error: 0.01458 Test error: 0.03400	 Test acc: 96.60%%
+[  20]  Training error: 0.01373 Test error: 0.03440	 Test acc: 96.56%%
+[  21]  Training error: 0.00938 Test error: 0.03140	 Test acc: 96.86%%
+[  22]  Training error: 0.08005 Test error: 0.09570	 Test acc: 90.43%%
+[  23]  Training error: 0.00957 Test error: 0.03270	 Test acc: 96.73%%
+[  24]  Training error: 0.00797 Test error: 0.03160	 Test acc: 96.84%%
+[  25]  Training error: 0.00773 Test error: 0.03100	 Test acc: 96.90%%
+[  26]  Training error: 0.00787 Test error: 0.03220	 Test acc: 96.78%%
+[  27]  Training error: 0.00547 Test error: 0.03160	 Test acc: 96.84%%
+[  28]  Training error: 0.00672 Test error: 0.03160	 Test acc: 96.84%%
+[  29]  Training error: 0.04305 Test error: 0.06110	 Test acc: 93.89%%
+[  30]  Training error: 0.00763 Test error: 0.03210	 Test acc: 96.79%%
+[  31]  Training error: 0.00718 Test error: 0.03240	 Test acc: 96.76%%
+[  32]  Training error: 0.00422 Test error: 0.03070	 Test acc: 96.93%%
+[  33]  Training error: 0.00637 Test error: 0.03050	 Test acc: 96.95%%
+[  34]  Training error: 0.00392 Test error: 0.03050	 Test acc: 96.95%%
+[  35]  Training error: 0.00310 Test error: 0.03050	 Test acc: 96.95%%
+[  36]  Training error: 0.00280 Test error: 0.02930	 Test acc: 97.07%%
+[  37]  Training error: 0.00063 Test error: 0.02790	 Test acc: 97.21%%
+[  38]  Training error: 0.00052 Test error: 0.02750	 Test acc: 97.25%%
+[  39]  Training error: 0.00022 Test error: 0.02760	 Test acc: 97.24%%
+[  40]  Training error: 0.00020 Test error: 0.02750	 Test acc: 97.25%%
+[  41]  Training error: 0.00017 Test error: 0.02750	 Test acc: 97.25%%
+[  42]  Training error: 0.00010 Test error: 0.02790	 Test acc: 97.21%%
+[  43]  Training error: 0.00012 Test error: 0.02760	 Test acc: 97.24%%
+[  44]  Training error: 0.00005 Test error: 0.02750	 Test acc: 97.25%%
+[  45]  Training error: 0.00005 Test error: 0.02760	 Test acc: 97.24%%
+[  46]  Training error: 0.00005 Test error: 0.02740	 Test acc: 97.26%%
+[  47]  Training error: 0.00003 Test error: 0.02770	 Test acc: 97.23%%
+[  48]  Training error: 0.00003 Test error: 0.02760	 Test acc: 97.24%%
+[  49]  Training error: 0.00003 Test error: 0.02780	 Test acc: 97.22%%
+[  50]  Training error: 0.00003 Test error: 0.02780	 Test acc: 97.22%%
+[  51]  Training error: 0.00003 Test error: 0.02780	 Test acc: 97.22%%
+[  52]  Training error: 0.00003 Test error: 0.02790	 Test acc: 97.21%%
+[  53]  Training error: 0.00002 Test error: 0.02780	 Test acc: 97.22%%
+[  54]  Training error: 0.00002 Test error: 0.02770	 Test acc: 97.23%%
+[  55]  Training error: 0.00002 Test error: 0.02770	 Test acc: 97.23%%
+[  56]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  57]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  58]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  59]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  60]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  61]  Training error: 0.00002 Test error: 0.02780	 Test acc: 97.22%%
+[  62]  Training error: 0.00002 Test error: 0.02780	 Test acc: 97.22%%
+[  63]  Training error: 0.00002 Test error: 0.02780	 Test acc: 97.22%%
+[  64]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  65]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  66]  Training error: 0.00002 Test error: 0.02790	 Test acc: 97.21%%
+[  67]  Training error: 0.00002 Test error: 0.02780	 Test acc: 97.22%%
+[  68]  Training error: 0.00002 Test error: 0.02780	 Test acc: 97.22%%
+[  69]  Training error: 0.00000 Test error: 0.02780	 Test acc: 97.22%%
+Done:)
